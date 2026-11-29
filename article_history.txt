@@ -7190,3 +7190,4 @@ https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southea
 https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini
 https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/
 https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/
+https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
