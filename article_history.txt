@@ -7216,3 +7216,6 @@ https://www.zdnet.com/innovation/linus-torvalds-ai-code-rant-linux-kernel/
 https://www.forrester.com/blogs/port-io-sees-a-factory-with-a-few-lights/
 https://www.forrester.com/blogs/tanium-converge-2026-the-endpoint-is-no-longer-just-a-device/
 https://www.forrester.com/blogs/four-developments-are-reshaping-the-event-technology-market/
+https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/
+https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/
+https://www.forrester.com/blogs/new-gtm-roles-wont-fix-a-broken-operating-model/
