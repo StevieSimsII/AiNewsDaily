@@ -7242,3 +7242,14 @@ https://www.forrester.com/blogs/is-industrial-ai-europes-opportunity/
 https://www.forrester.com/blogs/dells-ai-leadership-exchange-2026-the-leadership-mandate-for-ai-business-reinvention/
 https://www.forrester.com/blogs/multiplayer-ai-whats-wrong-with-it-and-how-should-we-prepare/
 https://www.forrester.com/blogs/scale-your-digital-rights-management-in-line-with-your-ai-scaled-content/
+https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/
+https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign
+https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries
+https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/
+https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/
+https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/
+https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/
+https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/
+https://www.forrester.com/blogs/are-you-the-main-character-or-an-npc-in-your-enterprise-ai-story/
+https://www.forrester.com/blogs/you-can-see-everything-and-still-understand-nothing-why-visibility-in-ai-governance-is-not-control/
+https://www.forrester.com/blogs/your-content-tech-stack-wasnt-built-for-ai-meet-agentic-content-systems/
