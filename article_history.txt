@@ -7253,3 +7253,14 @@ https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-t
 https://www.forrester.com/blogs/are-you-the-main-character-or-an-npc-in-your-enterprise-ai-story/
 https://www.forrester.com/blogs/you-can-see-everything-and-still-understand-nothing-why-visibility-in-ai-governance-is-not-control/
 https://www.forrester.com/blogs/your-content-tech-stack-wasnt-built-for-ai-meet-agentic-content-systems/
+https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/
+https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/
+https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement
+https://www.theverge.com/tech/1048977/google-gemini-4-live-launch
+https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked
+https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/
+https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/
+https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/
+https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/
+https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/
+https://www.zdnet.com/innovation/ai-entry-level-jobs-impact-hiring/
