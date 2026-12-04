@@ -41398,3 +41398,60 @@
 2026-12-03 20:22:58,030 - AI_News_Collector - INFO - Updated primary CSV with 601 total articles
 2026-12-03 20:22:58,030 - AI_News_Collector - INFO - Copied CSV to secondary location: /home/runner/work/AiNewsDaily/AiNewsDaily/web_app/data/ai_news.csv
 2026-12-03 20:22:58,030 - AI_News_Collector - INFO - CSV update completed successfully
+2026-12-04 20:11:57,790 - AI_News_Collector - INFO - Starting news collection, writing to: /home/runner/work/AiNewsDaily/AiNewsDaily/docs/data/ai_news.csv
+2026-12-04 20:11:57,791 - AI_News_Collector - INFO - Saved last update timestamp (Central Time): 2026-12-04
+2026-12-04 20:11:57,796 - AI_News_Collector - INFO - Read 601 articles from /home/runner/work/AiNewsDaily/AiNewsDaily/docs/data/ai_news.csv
+2026-12-04 20:11:57,796 - AI_News_Collector - INFO - Found 601 existing articles in CSV
+2026-12-04 20:11:57,796 - AI_News_Collector - INFO - Fetching articles from: technologyreview.com
+2026-12-04 20:11:57,876 - AI_News_Collector - INFO - Processing 10 entries from technologyreview.com
+2026-12-04 20:11:57,878 - AI_News_Collector - INFO - Found 5 AI-related articles from technologyreview.com
+2026-12-04 20:11:59,880 - AI_News_Collector - INFO - Fetching articles from: wired.com
+2026-12-04 20:12:00,272 - AI_News_Collector - WARNING - Request-based feed fetch failed for https://www.wired.com/feed/tag/artificial-intelligence/rss: 400 Client Error: Bad Request for url: https://www.wired.com/feed/tag/artificial-intelligence/rss
+2026-12-04 20:12:00,449 - AI_News_Collector - WARNING - Feed parsing warning for https://www.wired.com/feed/tag/artificial-intelligence/rss: <unknown>:2:0: not well-formed (invalid token)
+2026-12-04 20:12:00,449 - AI_News_Collector - WARNING - No entries found in feed: https://www.wired.com/feed/tag/artificial-intelligence/rss
+2026-12-04 20:12:02,451 - AI_News_Collector - INFO - Fetching articles from: wired.com
+2026-12-04 20:12:02,654 - AI_News_Collector - WARNING - Request-based feed fetch failed for https://www.wired.com/feed/tag/machine-learning/rss: 400 Client Error: Bad Request for url: https://www.wired.com/feed/tag/machine-learning/rss
+2026-12-04 20:12:02,981 - AI_News_Collector - WARNING - Feed parsing warning for https://www.wired.com/feed/tag/machine-learning/rss: <unknown>:2:0: not well-formed (invalid token)
+2026-12-04 20:12:02,982 - AI_News_Collector - WARNING - No entries found in feed: https://www.wired.com/feed/tag/machine-learning/rss
+2026-12-04 20:12:04,984 - AI_News_Collector - INFO - Fetching articles from: theverge.com
+2026-12-04 20:12:05,030 - AI_News_Collector - INFO - Processing 10 entries from theverge.com
+2026-12-04 20:12:05,030 - AI_News_Collector - INFO - Found 5 AI-related articles from theverge.com
+2026-12-04 20:12:07,033 - AI_News_Collector - INFO - Fetching articles from: techcrunch.com
+2026-12-04 20:12:07,083 - AI_News_Collector - INFO - Processing 20 entries from techcrunch.com
+2026-12-04 20:12:07,084 - AI_News_Collector - INFO - Found 5 AI-related articles from techcrunch.com
+2026-12-04 20:12:09,086 - AI_News_Collector - INFO - Fetching articles from: blog.google
+2026-12-04 20:12:09,273 - AI_News_Collector - INFO - Processing 20 entries from blog.google
+2026-12-04 20:12:09,273 - AI_News_Collector - INFO - Found 5 AI-related articles from blog.google
+2026-12-04 20:12:11,276 - AI_News_Collector - INFO - Fetching articles from: openai.com
+2026-12-04 20:12:11,453 - AI_News_Collector - WARNING - Request-based feed fetch failed for https://openai.com/blog/rss/: 404 Client Error: Not Found for url: https://openai.com/index/rss/
+2026-12-04 20:12:11,601 - AI_News_Collector - WARNING - Feed parsing warning for https://openai.com/blog/rss/: <unknown>:2:166171: not well-formed (invalid token)
+2026-12-04 20:12:11,602 - AI_News_Collector - WARNING - No entries found in feed: https://openai.com/blog/rss/
+2026-12-04 20:12:13,604 - AI_News_Collector - INFO - Fetching articles from: news.mit.edu
+2026-12-04 20:12:13,824 - AI_News_Collector - INFO - Processing 50 entries from news.mit.edu
+2026-12-04 20:12:13,824 - AI_News_Collector - INFO - Found 5 AI-related articles from news.mit.edu
+2026-12-04 20:12:15,827 - AI_News_Collector - INFO - Fetching articles from: venturebeat.com
+2026-12-04 20:12:15,885 - AI_News_Collector - WARNING - Request-based feed fetch failed for https://venturebeat.com/category/ai/feed/: 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
+2026-12-04 20:12:15,935 - AI_News_Collector - WARNING - Feed parsing warning for https://venturebeat.com/category/ai/feed/: <unknown>:2:39: not well-formed (invalid token)
+2026-12-04 20:12:15,936 - AI_News_Collector - WARNING - No entries found in feed: https://venturebeat.com/category/ai/feed/
+2026-12-04 20:12:17,938 - AI_News_Collector - INFO - Fetching articles from: zdnet.com
+2026-12-04 20:12:18,036 - AI_News_Collector - INFO - Processing 25 entries from zdnet.com
+2026-12-04 20:12:18,037 - AI_News_Collector - INFO - Found 5 AI-related articles from zdnet.com
+2026-12-04 20:12:20,039 - AI_News_Collector - INFO - Fetching articles from: gartner.com
+2026-12-04 20:12:20,129 - AI_News_Collector - WARNING - Request-based feed fetch failed for https://www.gartner.com/en/newsroom/press-releases.xml: 403 Client Error: Forbidden for url: https://www.gartner.com/en/newsroom/press-releases.xml
+2026-12-04 20:12:20,174 - AI_News_Collector - WARNING - Feed parsing warning for https://www.gartner.com/en/newsroom/press-releases.xml: <unknown>:111:43: mismatched tag
+2026-12-04 20:12:20,174 - AI_News_Collector - WARNING - No entries found in feed: https://www.gartner.com/en/newsroom/press-releases.xml
+2026-12-04 20:12:22,176 - AI_News_Collector - INFO - Fetching articles from: gartner.com
+2026-12-04 20:12:22,223 - AI_News_Collector - WARNING - Request-based feed fetch failed for https://www.gartner.com/smarterwithgartner/feed/: 403 Client Error: Forbidden for url: https://www.gartner.com/smarterwithgartner/feed/
+2026-12-04 20:12:22,274 - AI_News_Collector - WARNING - Feed parsing warning for https://www.gartner.com/smarterwithgartner/feed/: <unknown>:111:43: mismatched tag
+2026-12-04 20:12:22,274 - AI_News_Collector - WARNING - No entries found in feed: https://www.gartner.com/smarterwithgartner/feed/
+2026-12-04 20:12:24,276 - AI_News_Collector - INFO - Fetching articles from: forrester.com
+2026-12-04 20:12:24,822 - AI_News_Collector - INFO - Processing 10 entries from forrester.com
+2026-12-04 20:12:24,823 - AI_News_Collector - INFO - Found 4 AI-related articles from forrester.com
+2026-12-04 20:12:26,825 - AI_News_Collector - INFO - Fetching articles from: forrester.com
+2026-12-04 20:12:27,028 - AI_News_Collector - WARNING - Request-based feed fetch failed for https://www.forrester.com/press-newsroom/feed/: 404 Client Error: Not Found for url: https://www.forrester.com/press-newsroom/feed/
+2026-12-04 20:12:27,241 - AI_News_Collector - WARNING - Feed parsing warning for https://www.forrester.com/press-newsroom/feed/: <unknown>:16:52: not well-formed (invalid token)
+2026-12-04 20:12:27,241 - AI_News_Collector - WARNING - No entries found in feed: https://www.forrester.com/press-newsroom/feed/
+2026-12-04 20:12:29,243 - AI_News_Collector - INFO - Found 16 new articles to add
+2026-12-04 20:12:29,253 - AI_News_Collector - INFO - Updated primary CSV with 617 total articles
+2026-12-04 20:12:29,254 - AI_News_Collector - INFO - Copied CSV to secondary location: /home/runner/work/AiNewsDaily/AiNewsDaily/web_app/data/ai_news.csv
+2026-12-04 20:12:29,254 - AI_News_Collector - INFO - CSV update completed successfully
