@@ -7292,3 +7292,4 @@ https://www.forrester.com/blogs/dexm-trends-digital-workplace-leaders/
 https://www.forrester.com/blogs/oracle-ai-world-2026-oracle-gives-ai-agents-the-business-context-to-act/
 https://www.forrester.com/blogs/q3-ai-bubble-update-the-ai-build-out-has-started-running-on-borrowed-money/
 https://www.forrester.com/blogs/agentic-ai-needs-an-operating-model-not-another-stack-diagram/
+https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
