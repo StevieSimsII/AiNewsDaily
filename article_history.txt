@@ -7294,3 +7294,5 @@ https://www.forrester.com/blogs/q3-ai-bubble-update-the-ai-build-out-has-started
 https://www.forrester.com/blogs/agentic-ai-needs-an-operating-model-not-another-stack-diagram/
 https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
 https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
+https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
+https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
