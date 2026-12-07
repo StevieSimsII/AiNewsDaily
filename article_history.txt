@@ -7300,3 +7300,4 @@ https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-s
 https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music
 https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/
 https://www.zdnet.com/innovation/ai-job-cuts-wage-loss-by-state-tracker/
+https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
