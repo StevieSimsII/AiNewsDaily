@@ -7301,3 +7301,17 @@ https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing
 https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/
 https://www.zdnet.com/innovation/ai-job-cuts-wage-loss-by-state-tracker/
 https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
+https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/
+https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/
+https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
+https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect
+https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia
+https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/
+https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/
+https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/
+https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/
+https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/
+https://www.zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z/
+https://www.zdnet.com/innovation/ai-remote-work-improvements-cais/
+https://www.forrester.com/blogs/aws-reinvent-2026-aws-is-building-for-an-agentic-future/
+https://www.forrester.com/blogs/three-recommendations-from-the-content-creation-and-optimization-solutions-forrester-wave/
