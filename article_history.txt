@@ -7328,3 +7328,4 @@ https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-l
 https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/
 https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/
 https://www.zdnet.com/business/agent-security-business-risks-rsa-survey/
+https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/
