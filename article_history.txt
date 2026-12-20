@@ -7500,3 +7500,5 @@ https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-a
 https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
 https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
 https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/
+https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/
+https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/
