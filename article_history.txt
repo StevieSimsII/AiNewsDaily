@@ -7562,3 +7562,9 @@ https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-th
 https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/
 https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/
 https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/
+https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
+https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents
+https://www.theverge.com/tech/1062023/pangram-ai-writing-2026
+https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win
+https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
+https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/
