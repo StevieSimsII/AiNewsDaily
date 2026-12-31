@@ -7585,3 +7585,6 @@ https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-core
 https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic
 https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature
 https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/
+https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids
+https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
+https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/
