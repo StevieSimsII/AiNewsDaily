@@ -7589,3 +7589,5 @@ https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-ele
 https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
 https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/
 https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
+https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift
+https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027
